@@ -1,0 +1,242 @@
+@use "global" as *;
+
+.campaign {
+  padding: rem(39) rem(19);
+  border: rem(1) solid #8B6C3A;
+  background: rgba(255, 255, 255, 0.95);
+  position: relative;
+  @include mq("md") {
+    padding: rem(63) rem(19);
+  }
+}
+
+.campaign__title {
+  font-size: rem(20);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: $accent;
+  padding-block: rem(12);
+  width: fit-content;
+  margin-inline: auto;
+  position: relative;
+  @include mq("md") {
+    font-size: rem(40);
+    padding-block: rem(20) rem(16);
+    letter-spacing: 0.15em;
+  }
+}
+
+.campaign__title::before,
+.campaign__title::after {
+  content: "";
+  width: calc(100% + rem(20));
+  height: rem(1);
+  background-color: currentColor;
+  position: absolute;
+  left: rem(-10);
+  @include mq("md") {
+  width: calc(100% + rem(220));
+  left: rem(-110);
+  }
+}
+
+.campaign__title::before {
+  top: 0;
+}
+
+.campaign__title::after {
+  bottom: 0;
+}
+
+.campaign__catch {
+  margin-top: rem(31);
+  color: $accent;
+  font-size: rem(14);
+  line-height: 1;
+  letter-spacing: 0.05em;
+  padding: rem(7) rem(10) rem(17) rem(9);
+  width: fit-content;
+  position: absolute;
+  right: calc(50% - rem(148));
+  @include mq("md") {
+    margin-top: rem(50);
+    font-size: rem(28);
+    padding: rem(15) rem(26) rem(34) rem(23);
+    right: calc(50% - rem(320));
+  }
+}
+
+.campaign__catch::after {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background-image: url(/assets/images/common/campaign-icon.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.campaign__content {
+  margin-top: rem(78);
+  max-width: rem(225);
+  width: 100%;
+  margin-inline: auto;
+  @include mq("md") {
+    margin-top: rem(119);
+    max-width: rem(606);
+  }
+}
+
+.campaign__lead {
+  letter-spacing: 0.15em;
+  @include mq("md") {
+    font-size: rem(28);
+  }
+}
+
+.campaign__price {
+  margin-top: rem(16);
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto auto;
+  justify-content: space-between;
+  @include mq("md") {
+    font-size: rem(24);
+  }
+}
+
+.campaign__price-old {
+  display: grid;
+  position: relative;
+}
+
+.campaign__price-old::after {
+  content: "";
+  width: rem(24);
+  height: rem(26);
+  background-image: url(/assets/images/common/price-arrow.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  position: absolute;
+  top: 36%;
+  // transform: translateY(-50%);
+  left: calc(100% + rem(12));
+  @include mq("md") {
+    width: rem(49);
+    height: rem(52);
+    left: calc(100% + rem(97));
+  }
+}
+
+.campaign__price-amount {
+  font-size: rem(24);
+  letter-spacing: 0.1em;
+  @include mq("md") {
+    font-size: rem(40);
+  }
+}
+
+.campaign__price-wrapper {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.campaign__price-tax {
+  font-size: rem(24);
+}
+
+.campaign__price-new {
+  color: $accent;
+}
+
+.campaign__price-new span:nth-child(1) {
+  font-size: rem(40);
+  line-height: 1.8;
+  @include mq("md") {
+    font-size: rem(72);
+  }
+}
+
+.campaign__price-new span:nth-child(2) {
+  font-size: rem(72);
+  line-height: 1;
+  // letter-spacing: -0.115em;
+  @include mq("md") {
+    font-size: rem(160);
+  }
+}
+
+.campaign__period {
+  margin-top: rem(26);
+  display: grid;
+  gap: rem(10);
+  @include mq("md") {
+    grid-template-columns: auto auto;
+    gap: rem(20);
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.campaign__period-title {
+  font-size: rem(14);
+  letter-spacing: 0.05em;
+  padding: rem(5) rem(7);
+  border: 1px solid #393327;
+  width: fit-content;
+  @include mq("md") {
+    font-size: rem(18);
+    padding: rem(9) rem(18);
+  }
+}
+
+.campaign__date {
+  @include mq("md") {
+    font-size: rem(20);
+  }
+}
+
+.campaign__btn {
+  margin-top: rem(32);
+  text-align: center;
+  @include mq("md") {
+    margin-top: rem(52);
+  }
+}
+
+.campaign__btn a {
+  border-radius: 2px;
+  background: linear-gradient(266deg, #8B6C3A 23.24%, #B19464 55.28%, #8B6C3A 85.32%, #8B6C3A 85.32%);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16);
+  padding: rem(20) rem(33);
+  display: inline-block;
+  font-weight: 600;
+  line-height: 1.3125;
+  letter-spacing: 0.05em;
+  color: $white;
+  position: relative;
+  @include mq("md") {
+    font-size: rem(28);
+    padding: rem(27) rem(82) rem(25) rem(68);
+  }
+}
+
+.campaign__btn a::after {
+  @include mq("md") {
+    content: "";
+    width: rem(16);
+    height: rem(27);
+    background-image: url(/assets/images/common/cta-icon.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: rem(37);
+  }
+}

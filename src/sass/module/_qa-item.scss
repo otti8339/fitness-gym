@@ -1,0 +1,43 @@
+@use "global" as *;
+
+.qa-item__head {
+  display: grid;
+  grid-template-columns: rem(16) auto;
+  gap: rem(13);
+  cursor: pointer;
+}
+
+.qa-item__q-icon {
+  color: $accent;
+  font-family: $font-family-en;
+  font-size: rem(20);
+  line-height: 1;
+  letter-spacing: 0.1em;
+}
+
+.qa-item__question {
+  font-weight: 600;
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+.qa-item__body {
+  margin-top: rem(12);
+  display: grid;
+  grid-template-columns: rem(16) auto;
+  gap: rem(14);
+  @include mq("md") {
+    margin-top: rem(36);
+  }
+}
+
+.qa-item__a-icon {
+  font-size: rem(20);
+  line-height: 1;
+
+}
+
+.qa-item__answer {
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}

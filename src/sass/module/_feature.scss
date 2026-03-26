@@ -1,0 +1,111 @@
+@use "global" as *;
+
+.feature__cards {
+  margin-top: rem(40);
+}
+
+.feature__catch {
+  text-align: center;
+  color: $accent;
+  letter-spacing: 0.05em;
+  line-height: 1.6875;
+  font-weight: 600;
+  position: relative;
+  @include mq("md") {
+    font-size: rem(32);
+    letter-spacing: 0.1em;
+    line-height: 2;
+  }
+}
+
+.feature__catch::after {
+  content: "";
+  width: rem(40);
+  height: rem(29);
+  background-image: url(/assets/images/common/feature-icon.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: rem(-60);
+  @include mq("md") {
+    width: rem(60);
+  }
+}
+
+.feature__title {
+  margin-top: rem(90);
+}
+
+.feature__image {
+  margin-top: rem(56);
+  margin-bottom: 0;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  max-width: none;
+  box-sizing: border-box;
+  @supports (width: 100dvw) {
+    width: 100dvw;
+  }
+  @include mq("md") {
+    margin-top: rem(96);
+  }
+}
+
+.feature__image picture {
+  display: block;
+  @include mq("md") {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+.feature__image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  @include mq("md") {
+    clip-path: polygon(0 15%, 100% 0, 100% 85%, 0 100%);
+  }
+}
+
+.feature__image::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: rem(32);
+  background-color: $white;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+  pointer-events: none;
+  inset: -1px;
+  @include mq("md") {
+    inset: 0;
+    height: auto;
+    z-index: 0;
+    clip-path: polygon(0 0, 100% 0, 0 15%);
+  }
+}
+
+.feature__image::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  height: rem(32);
+  background-image: url(/assets/images/common/member-bg.png);
+  clip-path: polygon(0 100%, 100% 100%, 100% 0);
+  @include mq("md") {
+    inset: 0;
+    height: auto;
+    z-index: 0;
+    clip-path: polygon(100% 100%, 0 100%, 100% 85%);
+  }
+}
+
+

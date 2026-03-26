@@ -1,0 +1,9 @@
+@use "global" as *;
+
+.section-visual img {
+  aspect-ratio: 375 / 225;
+  object-fit: cover;
+  @include mq("md") {
+    aspect-ratio: 1440 / 400;
+  }
+}

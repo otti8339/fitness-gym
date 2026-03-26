@@ -1,0 +1,84 @@
+@use "global" as *;
+
+.profile__inner.inner {
+  max-width: rem(928);
+}
+
+.profile__content {
+  margin-top: rem(40);
+  display: grid;
+  gap: rem(32);
+  @include mq("md") {
+    margin-top: rem(80);
+    gap: rem(90);
+    grid-template-columns: 41% auto;
+  }
+}
+
+.profile__img img {
+  aspect-ratio: 335 / 335;
+  object-fit: cover;
+  @include mq("md") {
+    aspect-ratio: 360 / 360;
+  }
+}
+
+.profile__head {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.profile__name {
+  font-size: rem(24);
+  line-height: 1;
+  letter-spacing: 0.1em;
+}
+
+.profile__text {
+  margin-top: rem(24);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  @include mq("md") {
+    line-height: 2;
+    letter-spacing: 0.05em;
+  }
+}
+
+.profile__message {
+  margin-top: rem(48);
+  border: rem(1) solid $accent;
+  padding-block: rem(24);
+  padding-inline: rem(20);
+  @include mq("md") {
+    margin-top: rem(83);
+    padding-block: rem(64);
+    padding-inline: rem(89);
+  }
+}
+
+.profile__message-title {
+  font-family: $second-font-family;
+  font-size: rem(40);
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-align: center;
+  color: $accent;
+  @include mq("md") {
+    font-size: rem(56);
+    line-height: 0.71;
+  }
+
+}
+
+.profile__message__text {
+  margin-top: rem(16);
+  line-height: 1.8;
+  // letter-spacing: 0.02em;
+  @include mq("md") {
+    margin-top: rem(40);
+    line-height: 2;
+    letter-spacing: 0.1em;
+  }
+}

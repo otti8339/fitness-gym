@@ -1,0 +1,34 @@
+@use "global" as *;
+
+.sp-nav {
+  background-color: $white;
+  width: 66.6666%;
+  margin-left: auto;
+  height: 100vh;
+  padding-top: rem(56);
+}
+
+.sp-nav__items {
+  display: grid;
+  gap: rem(32);
+  text-align: center;
+}
+
+.sp-nav__item a {
+  font-family: $font-family-en;
+  display: block;
+}
+
+.sp-nav__sns {
+  margin-top: rem(56);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(24);
+
+}
+
+.sp-nav__sns a {
+  display: inline-block;
+  width: rem(40);
+}

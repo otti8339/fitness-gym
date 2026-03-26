@@ -1,0 +1,8 @@
+@use "global" as *;
+
+.lay-qa {
+  margin-block: rem(56);
+  @include mq("md") {
+    margin-block: rem(96);
+  }
+}

@@ -1,0 +1,8 @@
+@use "global" as *;
+
+.lay-price {
+  padding-top: rem(56);
+  @include mq("md") {
+    padding-top: rem(96);
+  }
+}

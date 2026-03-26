@@ -1,0 +1,77 @@
+@use "global" as *;
+
+.access__content {
+  margin-top: rem(40);
+  display: grid;
+  gap: rem(40);
+  @include mq("md") {
+    margin-top: rem(80);
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 0;
+  }
+}
+
+.access__name {
+  font-size: rem(18);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  @include mq("md") {
+    font-size: rem(24);
+  }
+}
+
+.access__catch {
+  margin-top: rem(8);
+  font-size: rem(14);
+  letter-spacing: 0.02em;
+  @include mq("md") {
+    font-size: inherit;
+    margin-top: rem(16);
+    letter-spacing: 0.1em;
+  }
+}
+
+.access__address {
+  margin-top: rem(20);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  @include mq("md") {
+    margin-top: rem(40);
+    line-height: 2;
+    letter-spacing: 0.1em;
+  }
+}
+
+.access__route {
+  margin-top: rem(12);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  @include mq("md") {
+    margin-top: rem(32);
+  }
+}
+
+.access__tel,
+.access__list {
+  margin-top: rem(12);
+  line-height: 1.8;
+  letter-spacing: 0.1em;
+  @include mq("md") {
+    margin-top: rem(40);
+  }
+}
+
+.access__map {
+  margin-inline: calc(50% - 50vw);
+  @include mq("md") {
+    margin-inline: inherit;
+  }
+}
+
+.access__map iframe {
+  aspect-ratio: 375 / 281;
+  @include mq("md") {
+    aspect-ratio: 520 / 390;
+  }
+}
+

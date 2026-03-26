@@ -1,0 +1,6 @@
+@use "global" as *;
+
+.MemberVoice-items {
+  display: grid;
+  gap: rem(40);
+}

@@ -1,0 +1,11 @@
+@use "global" as *;
+
+.sns-icons {
+  display: flex;
+  justify-content: center;
+  gap: rem(24);
+  @include mq("md") {
+    justify-content: end;
+  }
+}
+

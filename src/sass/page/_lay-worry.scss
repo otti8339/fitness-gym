@@ -1,0 +1,10 @@
+@use "global" as *;
+
+.lay-worry {
+  margin-top: rem(80);
+  padding-bottom: rem(56);
+  @include mq("md") {
+    margin-top: rem(96);
+    padding-bottom: 0;
+  }
+}

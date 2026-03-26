@@ -1,0 +1,12 @@
+@use "global" as *;
+
+.qa__inner.inner {
+  max-width: rem(930);
+}
+
+.qa__items {
+  margin-top: rem(40);
+  @include mq("md") {
+    margin-top: rem(80);
+  }
+}

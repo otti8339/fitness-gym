@@ -1,0 +1,61 @@
+@use "global" as *;
+
+.feature-card {
+  display: grid;
+  gap: rem(21);
+  @include mq("md") {
+    grid-template-columns: 42.452% auto;
+    align-items: center;
+    gap: rem(69);
+  }
+}
+
+.feature-card__body {
+  // margin-top: rem(21);
+}
+
+.feature-card__title {
+  font-size: rem(18);
+  font-weight: 600;
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+  padding-left: rem(12);
+  position: relative;
+  @include mq("md") {
+    font-size: rem(28);
+    line-height: 1.785;
+    letter-spacing: 0.1em;
+    padding-left: rem(20);
+    font-weight: 400;
+  }
+}
+
+.feature-card__title::before {
+  content: "";
+  width: rem(2);
+  height: rem(65);
+  background-color: $accent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  @include mq("md") {
+    height: rem(100);
+  }
+
+}
+
+.feature-card__title.is-hang {
+  padding-left: 1.5em;
+  text-indent: -1em;
+}
+
+.feature-card__text {
+  margin-top: rem(12);
+  letter-spacing: 0.02em;
+  line-height: 1.8;
+  @include mq("md") {
+    margin-top: rem(32);
+    line-height: 2;
+    letter-spacing: 0.05em;
+  }
+}

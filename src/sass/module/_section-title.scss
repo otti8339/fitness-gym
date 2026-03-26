@@ -1,0 +1,52 @@
+@use "global" as *;
+
+.section-title {
+  text-align: center;
+}
+
+.section-title--left {
+  text-align: left;
+}
+
+.section-title__en {
+  font-family: $font-family-en;
+  font-size: rem(28);
+  letter-spacing: 0.05em;
+  @include mq("md") {
+    font-size: rem(56);
+    line-height: 1;
+    letter-spacing: 0.08em;
+  }
+
+}
+
+.section-title__en--decoration {
+  @include mq("md") {
+    position: relative;
+    display: inline-block;
+  }
+}
+
+.section-title__en--decoration::after {
+  @include mq("md") {
+    content: "";
+    width: rem(340);
+    height: rem(1.2);
+    background-color: $black;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    // right: rem(33);
+    left: calc(100% + 32px);
+  }
+}
+
+.section-title__ja {
+  font-size: rem(14);
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  @include mq("md") {
+    font-size: rem(16);
+    margin-top: rem(40);
+  }
+}

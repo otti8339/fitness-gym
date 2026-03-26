@@ -1,0 +1,86 @@
+@use "global" as *;
+
+.voice {
+  margin-top: rem(56);
+  @include mq("md") {
+    margin-top: rem(96);
+  }
+}
+
+.voice__title {
+  font-size: rem(20);
+  color: $accent;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  @include mq("md") {
+    font-size: rem(32);
+    letter-spacing: 0.1em;
+  }
+}
+
+.voice__items {
+  margin-top: rem(40);
+  display: grid;
+  gap: rem(40);
+}
+
+.voice__item {
+  display: grid;
+  gap: rem(23.67);
+  @include mq("md") {
+    grid-template-columns: 49.05% 42.452%;
+    align-items: center;
+    gap: rem(90);
+  }
+}
+
+.voice__item:nth-child(even) {
+  @include mq("md") {
+    grid-template-columns: 42.452% 47.83%;
+    gap: rem(103);
+  }
+}
+
+.voice__item:nth-child(odd) {
+  @include mq("md") {
+    .voice__item-img {
+      order: 2;
+    }
+  }
+}
+
+
+.voice__item-img img {
+  aspect-ratio: 335 / 223;
+  object-fit: cover;
+}
+
+.voice__item-body {
+}
+
+.voice__item-title {
+  font-size: rem(18);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  @include mq("md") {
+    font-size: rem(24);
+    letter-spacing: 0.1em;
+  }
+}
+
+.voice__item-text {
+  margin-top: rem(12);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+}
+
+.voice__item-footer {
+  margin-top: rem(12);
+  font-size: rem(14);
+  letter-spacing: 0.05em;
+  @include mq("md") {
+    font-size: rem(16);
+    text-align: right;
+  }
+}

@@ -1,0 +1,15 @@
+@use "global" as *;
+
+.pc-nav__items {
+  display: flex;
+  align-items: center;
+  gap: rem(32);
+}
+
+.pc-nav__item a {
+  font-family: $font-family-en;
+  font-size: rem(15);
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+}

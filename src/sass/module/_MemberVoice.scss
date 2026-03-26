@@ -1,0 +1,54 @@
+@use "global" as *;
+
+.MemberVoice {
+  position: relative;
+  background-image: url(/assets/images/common/member-bg.png);
+
+}
+
+:root {
+  --overlap: 32px;
+  --skew: -4deg;
+  --slope: 32px;
+}
+
+.MemberVoice::after {
+  content: "";
+  position: absolute;
+  left: -2px;                   /* 端の隙間防止で少し広げる */
+  right: -2px;
+  top: calc(-1 * var(--overlap));
+  height: calc(var(--overlap) + 40px); /* 斜めで足りなくならないよう少し厚めに */
+  background: inherit;          /* 親と同じ色 */
+  transform: skewY(var(--skew));
+  transform-origin: 0 100%;     /* 左下基準で傾ける */
+  z-index: 1;
+  pointer-events: none;
+
+  // content: "";
+  // position: absolute;
+  // left: 0; right: 0;
+  // top: calc(-1 * var(--overlap));
+  // height: calc(var(--overlap) + var(--slope) + 20px); /* 余裕を持たせる */
+  // background: inherit;
+  // z-index: 1;
+  // pointer-events: none;
+
+  // clip-path: polygon(
+  //   0 100%,
+  //   100% calc(100% - var(--slope)),
+  //   100% 0,
+  //   0 0
+  // );
+}
+
+.MemberVoice__items {
+  margin-top: rem(40);
+  @include mq("md") {
+    margin-top: rem(80);
+  }
+}
+
+
+
+

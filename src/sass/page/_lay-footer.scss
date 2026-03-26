@@ -1,0 +1,8 @@
+@use "global" as *;
+
+.lay-footer {
+  padding-block: rem(32) rem(28);
+  @include mq("md") {
+  padding-block: rem(48) rem(40);
+  }
+}

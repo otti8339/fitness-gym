@@ -1,0 +1,8 @@
+@use "global" as *;
+
+.lay-flow {
+  padding-block: rem(56);
+  @include mq("md") {
+    padding-block: rem(96);
+  }
+}

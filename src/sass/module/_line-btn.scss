@@ -1,0 +1,17 @@
+@use "global" as *;
+
+.line-btn {
+
+}
+
+.line-btn a {
+  display: inline-block;
+  color: $white;
+  font-size: rem(14);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.2em;
+  border-radius: rem(2);
+  background: linear-gradient(259deg, #8B6C3A 21.4%, #B19464 58.78%, #8B6C3A 96.8%);
+  padding: rem(12) rem(28);
+}

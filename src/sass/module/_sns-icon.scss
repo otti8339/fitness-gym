@@ -1,0 +1,7 @@
+@use "global" as *;
+
+.sns-icon a {
+  display: inline-block;
+  max-width: rem(40);
+  width: 100%;
+}

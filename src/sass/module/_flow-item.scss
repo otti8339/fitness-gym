@@ -1,0 +1,37 @@
+@use "global" as *;
+
+.flow-item__img img {
+  aspect-ratio: 335 / 335;
+  object-fit: cover;
+}
+
+.flow-item__body {
+  margin-top: rem(24);
+}
+
+.flow-item__step {
+  color: $accent;
+  line-height: 1;
+  letter-spacing: 0.1em;
+}
+
+.flow-item__title {
+  margin-top: rem(16);
+  font-size: rem(18);
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  @include mq("md") {
+    font-size: rem(22);
+    letter-spacing: 0.02em;
+  }
+}
+
+.flow-item__text {
+  margin-top: rem(8);
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  @include mq("md") {
+    margin-top: rem(16);
+    line-height: 2;
+  }
+}
