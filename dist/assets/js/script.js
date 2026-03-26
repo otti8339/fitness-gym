@@ -21,8 +21,20 @@ jQuery(function ($) {
     $(this).next().slideToggle();
     // $(this).toggleClass('is-active');
   });
-});
 
+  // ダミーリンクのアラート
+  var dummyLinks = document.querySelectorAll('a[href="#"], a[href=""]');
+  dummyLinks.forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (link.closest('.line-btn')) {
+        alert("実際の案件ではLINE予約機能を実装します。");
+      } else {
+        alert("このサイトはデモページです。\nトップページのみ実装しています。");
+      }
+    });
+  });
+});
 function markMultiline() {
   document.querySelectorAll('.worry__item').forEach(function (li) {
     li.classList.remove('is-multiline');

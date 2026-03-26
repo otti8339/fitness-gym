@@ -20,6 +20,21 @@ jQuery(function ($) { // この中であればWordpressでも「$」が使用可
     // $(this).toggleClass('is-active');
   });
 
+ // ダミーリンクのアラート
+const dummyLinks = document.querySelectorAll('a[href="#"], a[href=""]');
+
+dummyLinks.forEach((link) => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    
+    if (link.closest('.line-btn')) {
+      alert("実際の案件ではLINE予約機能を実装します。");
+    } else {
+      alert("このサイトはデモページです。\nトップページのみ実装しています。");
+    }
+  });
+});
+
 });
 
 function markMultiline() {
@@ -65,6 +80,8 @@ $(function () {
     }
   });
 });
+
+
 
 
 
